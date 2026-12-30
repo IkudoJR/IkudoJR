@@ -12,7 +12,7 @@ After work I'm on the security side: finding what could go wrong, deciding what 
 
 <a href="https://github.com/IkudoJR/GRC-System"><img src="assets/grc-dashboard.png" alt="GRC Platform dashboard with a risk matrix, the top risks and compliance by framework" width="100%"></a>
 
-**[GRC Platform](https://github.com/IkudoJR/GRC-System)** started as my final year project and is now in version 2.
+**[GRC Platform](https://github.com/IkudoJR/GRC-System)** started as my graduation project and is now in version 2.
 
 - Rates each risk before and after its controls with the NIST SP 800-30 matrix
 - Warns when a rating has no control behind it
