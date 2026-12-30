@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" role="img" aria-label="Mohamed Alkhamisy, also known as Kudo. GRC, penetration testing and digital forensics.">
+<style>
+.n{font:700 64px 'Segoe UI',Helvetica,Arial,sans-serif;fill:#fff4ea;letter-spacing:-1.5px}
+.m{font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace}
+.k{font-size:21px;fill:#ff9a3c}
+.r{font-size:27px;fill:#ffd9b8;opacity:0;animation:show 9s infinite;animation-delay:-.4s}
+.r2{animation-delay:2.6s}.r3{animation-delay:5.6s}
+.a{font-size:14px;fill:#a8674a}
+.c{animation:glow 4.4s ease-in-out infinite}
+.ring{fill:none;stroke:#fff4ea;stroke-width:2.5;animation:ring 2.2s ease-in-out infinite}
+.cur{fill:#ff9a3c;animation:blink 1s steps(1) infinite}
+@keyframes show{0%{opacity:0}4%,30%{opacity:1}34%,100%{opacity:0}}
+@keyframes glow{0%,100%{opacity:.62}50%{opacity:1}}
+@keyframes ring{0%,100%{opacity:.25}50%{opacity:1}}
+@keyframes blink{50%{opacity:0}}
+@media (prefers-reduced-motion:reduce){.c,.ring,.cur,.r{animation:none}.r1{opacity:1}}
+</style>
+<defs>
+<radialGradient id="e" cx="84%" cy="42%" r="62%"><stop offset="0" stop-color="#5a1f08" stop-opacity=".75"/><stop offset="1" stop-color="#0d0807" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="1200" height="340" rx="16" fill="#0d0807"/>
+<rect width="1200" height="340" rx="16" fill="url(#e)"/>
+<text x="64" y="98" class="m k">Hi, I'm Kudo.</text>
+<text x="60" y="172" class="n">Mohamed Alkhamisy</text>
+<rect x="64" y="216" width="4" height="32" class="cur"/>
+<text x="82" y="241" class="m r r1">I turn findings into risks.</text>
+<text x="82" y="241" class="m r r2">I break things in the lab.</text>
+<text x="82" y="241" class="m r r3">I follow the evidence.</text>
+<rect class="c" x="862" y="52" width="40" height="40" rx="5" fill="#b5430e" style="animation-delay:0.88s"/>
+<rect class="c" x="909" y="52" width="40" height="40" rx="5" fill="#dd5c12" style="animation-delay:1.10s"/>
+<rect class="c" x="956" y="52" width="40" height="40" rx="5" fill="#f47a1c" style="animation-delay:1.32s"/>
+<rect class="c" x="1003" y="52" width="40" height="40" rx="5" fill="#ff9a3c" style="animation-delay:1.54s"/>
+<rect class="c" x="1050" y="52" width="40" height="40" rx="5" fill="#ffc070" style="animation-delay:1.76s"/>
+<rect class="c" x="862" y="99" width="40" height="40" rx="5" fill="#87300c" style="animation-delay:0.66s"/>
+<rect class="c" x="909" y="99" width="40" height="40" rx="5" fill="#b5430e" style="animation-delay:0.88s"/>
+<rect class="c" x="956" y="99" width="40" height="40" rx="5" fill="#dd5c12" style="animation-delay:1.10s"/>
+<rect class="c" x="1003" y="99" width="40" height="40" rx="5" fill="#f47a1c" style="animation-delay:1.32s"/>
+<rect class="c" x="1050" y="99" width="40" height="40" rx="5" fill="#ff9a3c" style="animation-delay:1.54s"/>
+<rect class="c" x="862" y="146" width="40" height="40" rx="5" fill="#5c210b" style="animation-delay:0.44s"/>
+<rect class="c" x="909" y="146" width="40" height="40" rx="5" fill="#87300c" style="animation-delay:0.66s"/>
+<rect class="c" x="956" y="146" width="40" height="40" rx="5" fill="#b5430e" style="animation-delay:0.88s"/>
+<rect class="c" x="1003" y="146" width="40" height="40" rx="5" fill="#dd5c12" style="animation-delay:1.10s"/>
+<rect class="c" x="1050" y="146" width="40" height="40" rx="5" fill="#f47a1c" style="animation-delay:1.32s"/>
+<rect class="c" x="862" y="193" width="40" height="40" rx="5" fill="#3a180b" style="animation-delay:0.22s"/>
+<rect class="c" x="909" y="193" width="40" height="40" rx="5" fill="#5c210b" style="animation-delay:0.44s"/>
+<rect class="c" x="956" y="193" width="40" height="40" rx="5" fill="#87300c" style="animation-delay:0.66s"/>
+<rect class="c" x="1003" y="193" width="40" height="40" rx="5" fill="#b5430e" style="animation-delay:0.88s"/>
+<rect class="c" x="1050" y="193" width="40" height="40" rx="5" fill="#dd5c12" style="animation-delay:1.10s"/>
+<rect class="c" x="862" y="240" width="40" height="40" rx="5" fill="#24120b" style="animation-delay:0.00s"/>
+<rect class="c" x="909" y="240" width="40" height="40" rx="5" fill="#3a180b" style="animation-delay:0.22s"/>
+<rect class="c" x="956" y="240" width="40" height="40" rx="5" fill="#5c210b" style="animation-delay:0.44s"/>
+<rect class="c" x="1003" y="240" width="40" height="40" rx="5" fill="#87300c" style="animation-delay:0.66s"/>
+<rect class="c" x="1050" y="240" width="40" height="40" rx="5" fill="#b5430e" style="animation-delay:0.88s"/>
+<rect class="ring" x="1000" y="96" width="46" height="46" rx="7"/>
+<text x="862" y="303" class="m a">impact</text>
+<text transform="translate(848 280) rotate(-90)" class="m a">likelihood</text>
+</svg>
