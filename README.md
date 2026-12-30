@@ -1,4 +1,4 @@
-<img src="assets/banner.svg" alt="Mohamed Alkhamisy, also known as Kudo" width="100%">
+<img src="assets/banner-kudo.svg" alt="Mohamed Alkhamisy, also known as Kudo" width="100%">
 
 <a href="https://drive.google.com/file/d/1njgPU9-vwtJWMr1OopIzc6en6p-C1RGe/view?usp=sharing"><img src="assets/button-cv.svg" alt="Read my CV" height="38"></a>
 <a href="https://www.linkedin.com/in/mohamed-alkhamisy/"><img src="assets/button-linkedin.svg" alt="LinkedIn" height="38"></a>
@@ -32,10 +32,25 @@ After work I'm on the security side: finding what could go wrong, deciding what 
 
 ## What I do and what I use
 
-| | |
-|---|---|
-| **GRC**<br>Turn a messy pile of findings into a risk register that a manager can use | ![ISO 27001](https://img.shields.io/badge/ISO_27001-24120b?style=flat-square) ![NIST SP 800-30](https://img.shields.io/badge/NIST_SP_800--30-24120b?style=flat-square) ![PCI DSS](https://img.shields.io/badge/PCI_DSS-24120b?style=flat-square) ![SOC 2](https://img.shields.io/badge/SOC_2-24120b?style=flat-square) |
-| **Penetration testing**<br>Learn how controls fail by breaking them in my own labs | ![Kali Linux](https://img.shields.io/badge/Kali_Linux-24120b?style=flat-square&logo=kalilinux&logoColor=ff9a3c) ![Nmap](https://img.shields.io/badge/Nmap-24120b?style=flat-square) ![Nessus](https://img.shields.io/badge/Nessus-24120b?style=flat-square) ![Burp Suite](https://img.shields.io/badge/Burp_Suite-24120b?style=flat-square&logo=burpsuite&logoColor=ff9a3c) ![Metasploit](https://img.shields.io/badge/Metasploit-24120b?style=flat-square&logo=metasploit&logoColor=ff9a3c) |
-| **Digital forensics**<br>Work backwards from the evidence, 30+ lab scenarios so far | ![Autopsy](https://img.shields.io/badge/Autopsy-24120b?style=flat-square) ![FTK Imager](https://img.shields.io/badge/FTK_Imager-24120b?style=flat-square) ![Volatility](https://img.shields.io/badge/Volatility-24120b?style=flat-square) ![Wireshark](https://img.shields.io/badge/Wireshark-24120b?style=flat-square&logo=wireshark&logoColor=ff9a3c) ![Splunk](https://img.shields.io/badge/Splunk-24120b?style=flat-square&logo=splunk&logoColor=ff9a3c) |
-| **Systems**<br>Keep things running at work, and rebuild them at home | ![Windows Server](https://img.shields.io/badge/Windows_Server-24120b?style=flat-square) ![Active Directory](https://img.shields.io/badge/Active_Directory-24120b?style=flat-square) ![Linux](https://img.shields.io/badge/Linux-24120b?style=flat-square&logo=linux&logoColor=ff9a3c) ![VPN](https://img.shields.io/badge/VPN-24120b?style=flat-square) |
-| **Code**<br>Small tools and one big app | ![Python](https://img.shields.io/badge/Python-24120b?style=flat-square&logo=python&logoColor=ff9a3c) ![Bash](https://img.shields.io/badge/Bash-24120b?style=flat-square&logo=gnubash&logoColor=ff9a3c) ![C++](https://img.shields.io/badge/C%2B%2B-24120b?style=flat-square&logo=cplusplus&logoColor=ff9a3c) ![Node.js](https://img.shields.io/badge/Node.js-24120b?style=flat-square&logo=nodedotjs&logoColor=ff9a3c) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-24120b?style=flat-square&logo=postgresql&logoColor=ff9a3c) |
+<table>
+<tr>
+<td width="42%"><b>GRC</b><br>Turn a messy pile of findings into a risk register that a manager can use</td>
+<td><img src="https://img.shields.io/badge/ISO_27001-24120b?style=flat-square" alt="ISO 27001"> <img src="https://img.shields.io/badge/NIST_SP_800--30-24120b?style=flat-square" alt="NIST SP 800-30"> <img src="https://img.shields.io/badge/PCI_DSS-24120b?style=flat-square" alt="PCI DSS"> <img src="https://img.shields.io/badge/SOC_2-24120b?style=flat-square" alt="SOC 2"></td>
+</tr>
+<tr>
+<td width="42%"><b>Penetration testing</b><br>Learn how controls fail by breaking them in my own labs</td>
+<td><img src="https://img.shields.io/badge/Kali_Linux-24120b?style=flat-square&amp;logo=kalilinux&amp;logoColor=ff9a3c" alt="Kali Linux"> <img src="https://img.shields.io/badge/Nmap-24120b?style=flat-square" alt="Nmap"> <img src="https://img.shields.io/badge/Nessus-24120b?style=flat-square" alt="Nessus"> <img src="https://img.shields.io/badge/Burp_Suite-24120b?style=flat-square&amp;logo=burpsuite&amp;logoColor=ff9a3c" alt="Burp Suite"> <img src="https://img.shields.io/badge/Metasploit-24120b?style=flat-square&amp;logo=metasploit&amp;logoColor=ff9a3c" alt="Metasploit"></td>
+</tr>
+<tr>
+<td width="42%"><b>Digital forensics</b><br>Work backwards from the evidence, 30+ lab scenarios so far</td>
+<td><img src="https://img.shields.io/badge/Autopsy-24120b?style=flat-square" alt="Autopsy"> <img src="https://img.shields.io/badge/FTK_Imager-24120b?style=flat-square" alt="FTK Imager"> <img src="https://img.shields.io/badge/Volatility-24120b?style=flat-square" alt="Volatility"> <img src="https://img.shields.io/badge/Wireshark-24120b?style=flat-square&amp;logo=wireshark&amp;logoColor=ff9a3c" alt="Wireshark"> <img src="https://img.shields.io/badge/Splunk-24120b?style=flat-square&amp;logo=splunk&amp;logoColor=ff9a3c" alt="Splunk"></td>
+</tr>
+<tr>
+<td width="42%"><b>Systems</b><br>Keep things running at work, and rebuild them at home</td>
+<td><img src="https://img.shields.io/badge/Windows_Server-24120b?style=flat-square" alt="Windows Server"> <img src="https://img.shields.io/badge/Active_Directory-24120b?style=flat-square" alt="Active Directory"> <img src="https://img.shields.io/badge/Linux-24120b?style=flat-square&amp;logo=linux&amp;logoColor=ff9a3c" alt="Linux"> <img src="https://img.shields.io/badge/VPN-24120b?style=flat-square" alt="VPN"></td>
+</tr>
+<tr>
+<td width="42%"><b>Code</b><br>Small tools and one big app</td>
+<td><img src="https://img.shields.io/badge/Python-24120b?style=flat-square&amp;logo=python&amp;logoColor=ff9a3c" alt="Python"> <img src="https://img.shields.io/badge/Bash-24120b?style=flat-square&amp;logo=gnubash&amp;logoColor=ff9a3c" alt="Bash"> <img src="https://img.shields.io/badge/C%2B%2B-24120b?style=flat-square&amp;logo=cplusplus&amp;logoColor=ff9a3c" alt="C++"> <img src="https://img.shields.io/badge/Node.js-24120b?style=flat-square&amp;logo=nodedotjs&amp;logoColor=ff9a3c" alt="Node.js"> <img src="https://img.shields.io/badge/PostgreSQL-24120b?style=flat-square&amp;logo=postgresql&amp;logoColor=ff9a3c" alt="PostgreSQL"></td>
+</tr>
+</table>
