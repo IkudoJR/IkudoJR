@@ -19,7 +19,7 @@ After work I'm on the security side: finding what could go wrong, deciding what 
 <td width="50%" valign="top">
 
 **[GRC Platform](https://github.com/IkudoJR/GRC-System)**<br>
-My final year project. It tracks assets and risks, and maps controls to ISO 27001, PCI DSS, SOC 2 and GDPR.
+My final year project, later rebuilt around a real risk method. It rates risks with the NIST matrix and maps controls to ISO 27001 and SOC 2.
 
 </td>
 <td width="50%" valign="top">
