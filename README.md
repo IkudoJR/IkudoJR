@@ -16,9 +16,10 @@ GRC • Penetration Testing • Digital Forensics
 
 | Project | What it is | Built with |
 |---|---|---|
-| **[GRC Platform](https://github.com/IkudoJR/GRC-System)** | Web app that tracks assets, risks and controls, and maps controls to ISO 27001, PCI DSS, SOC 2 and GDPR | Node.js, Express, PostgreSQL, Prisma |
-| **[Risk Assessment](https://drive.google.com/file/d/14CCBjQ_HkYE9-wG1FuO9z__kPCm7ausa/view?usp=sharing)** | Simulated case study: 12 findings turned into an 11-risk register with treatment plans and an executive summary | NIST SP 800-30 |
-| **[ISMS Framework](https://drive.google.com/file/d/172pwjlkFAoyAUJGgw_cw_0XNJvPCzn6_/view?usp=sharing)** | ISO 27001 framework for a case-study microfinance company | ISO 27001 Annex A |
+| **[GRC Platform](https://github.com/IkudoJR/GRC-System)** | Final year project. Web app that tracks assets, risks and controls, and maps controls to ISO 27001, PCI DSS, SOC 2 and GDPR | Node.js, Express, PostgreSQL, Prisma |
+| **[Risk Assessment](https://github.com/IkudoJR/grc-case-studies#1-risk-assessment-avenloft)** | Simulated case study: 12 findings turned into an 11-risk register with treatment plans and an executive summary | NIST SP 800-30 |
+| **[ISMS Framework](https://github.com/IkudoJR/grc-case-studies#2-isms-framework-finedge)** | ISO 27001 framework for a case-study microfinance company | ISO 27001 Annex A |
+| **[Windows Server Lab](https://github.com/IkudoJR/windows-server-lab)** | A Windows domain with two domain controllers, Group Policy, auditing, BitLocker and VPN | Windows Server 2022, PowerShell |
 | **[Crypto](https://github.com/IkudoJR/Crypto)** | Ransomware proof of concept, made to study how file encryption works. For education only | C++, x86 Assembly |
 
 ## Tools
